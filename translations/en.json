@@ -1287,5 +1287,8 @@
   "claimCodeTooManyTries": "Too many wrong tries. Send a new code.",
   "claimCodeTooManySends": "We've sent enough codes for now. We'll check your claim by hand.",
   "claimCodeNoEmail": "We don't have an email address for this school. We'll check your claim by hand.",
-  "schoolPickerNeedName": "Keep typing: add part of the school's name or its town."
+  "schoolPickerNeedName": "Keep typing: add part of the school's name or its town.",
+  "lbCreateSchoolTitle": "Create School Leaderboard",
+  "lbCreateNewspaperTitle": "Create Newspaper Leaderboard",
+  "lbCreateSocialTitle": "Create Social Leaderboard"
 }
