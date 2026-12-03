@@ -102,6 +102,8 @@
   "childSaving": "Enregistrement…",
   "childSchoolCode": "Code de l'école",
   "childSchoolCodePlaceholder": "code de 3-10 caractères",
+  "childSchoolSkip": "Passer",
+  "childSchoolTitle": "Dans quelle école va votre enfant ?",
   "childSwitchTo": "Passer à",
   "childUsernameHint": "Le nom de votre enfant dans les classements.",
   "childUsernameLabel": "Nom d'utilisateur",

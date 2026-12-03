@@ -102,6 +102,8 @@
   "childSaving": "Kaydediliyor…",
   "childSchoolCode": "Okul Kodu",
   "childSchoolCodePlaceholder": "3-10 karakter kod",
+  "childSchoolSkip": "Atla",
+  "childSchoolTitle": "Çocuğun hangi okula gidiyor?",
   "childSwitchTo": "Geçiş yap",
   "childUsernameHint": "Çocuğunun liderlik tablolarındaki adı.",
   "childUsernameLabel": "Kullanıcı Adı",

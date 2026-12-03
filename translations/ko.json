@@ -102,6 +102,8 @@
   "childSaving": "저장 중…",
   "childSchoolCode": "학교 코드",
   "childSchoolCodePlaceholder": "3-10자 코드",
+  "childSchoolSkip": "건너뛰기",
+  "childSchoolTitle": "자녀가 다니는 학교는 어디인가요?",
   "childSwitchTo": "전환",
   "childUsernameHint": "순위표에 표시될 자녀의 이름입니다.",
   "childUsernameLabel": "사용자 이름",

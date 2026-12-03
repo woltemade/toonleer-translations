@@ -131,6 +131,8 @@
   "childSaving": "Saving…",
   "childSchoolCode": "School Code",
   "childSchoolCodePlaceholder": "3-10 char code",
+  "childSchoolSkip": "Skip",
+  "childSchoolTitle": "Which school does your child go to?",
   "childSwitchTo": "Switch to",
   "childUsernameHint": "Your child's name on the leaderboards.",
   "childUsernameLabel": "Username",

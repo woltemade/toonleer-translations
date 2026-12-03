@@ -102,6 +102,8 @@
   "childSaving": "Guardando…",
   "childSchoolCode": "Código de Escuela",
   "childSchoolCodePlaceholder": "código de 3-10 caracteres",
+  "childSchoolSkip": "Omitir",
+  "childSchoolTitle": "¿A qué colegio va tu hijo?",
   "childSwitchTo": "Cambiar a",
   "childUsernameHint": "El nombre de tu hijo en las clasificaciones.",
   "childUsernameLabel": "Nombre de usuario",

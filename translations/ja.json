@@ -102,6 +102,8 @@
   "childSaving": "保存中…",
   "childSchoolCode": "学校コード",
   "childSchoolCodePlaceholder": "3〜10文字のコード",
+  "childSchoolSkip": "スキップ",
+  "childSchoolTitle": "お子さまはどの学校に通っていますか？",
   "childSwitchTo": "切り替え",
   "childUsernameHint": "ランキングに表示されるお子さまの名前です。",
   "childUsernameLabel": "ユーザー名",
