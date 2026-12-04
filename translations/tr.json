@@ -345,7 +345,7 @@
   "lbCancel": "İptal",
   "lbCannotFollowSelf": "Kendini takip edemezsin",
   "lbChooseFullBirthdate": "Yıl, ay ve günü seç",
-  "lbChooseRole": "Hakkınızda",
+  "lbChooseRole": "Ben bir...",
   "lbChooseType": "Tür Seç",
   "lbCodeCustom": "Özel kod",
   "lbCodeCustomDesc": "3-10 harf veya rakam. İki kod da çalışır.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Arkadaşı Kaldır",
   "lbRemoveMember": "Üyeyi kaldır",
   "lbRemovingBtn": "Kaldırılıyor...",
-  "lbRolePrompt": "Önce, sizi en iyi tanımlayan hangisi? Bu, deneyiminizi kişiselleştirmemize yardımcı olur.",
+  "lbRolePrompt": "Sana en uygun olanı seç.",
   "lbSchool": "Okul",
   "lbSchoolMaterials": "Okul Materyalleri",
   "lbSendCode": "Kod Gönder",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Kullanıcı adı gereklidir",
   "uiUsernameSection": "Kullanıcı Adı",
   "uiUsernameTaken": "Kullanıcı adı zaten alınmış",
-  "upgrade": "Yükselt"
+  "upgrade": "Yükselt",
+  "hpSchoolsEyebrow": "Okulunu bul",
+  "hpSchoolsHeading": "{countries} ülkede {schools} okulun zaten bir lider tablosu var.",
+  "hpSchoolsBody": "Her okul hazır ve seni bekliyor. Okulunu bul, katıl; oynadığın her oyun okulun için sayılsın.",
+  "hpSchoolsCta": "Okulunu bul",
+  "lbSchoolJoinedPlay": "{school} okuluna katıldın! Okulun için puan kazanmak üzere bugünün Toonleer'ını oyna.",
+  "lbSchoolJoinedPlayCta": "Bugünün Toonleer'ını oyna"
 }

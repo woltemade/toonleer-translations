@@ -345,7 +345,7 @@
   "lbCancel": "Batal",
   "lbCannotFollowSelf": "Kamu tidak bisa mengikuti dirimu sendiri",
   "lbChooseFullBirthdate": "Pilih tahun, bulan, dan tanggal",
-  "lbChooseRole": "Tentang Anda",
+  "lbChooseRole": "Saya seorang...",
   "lbChooseType": "Pilih Jenis",
   "lbCodeCustom": "Kode khusus",
   "lbCodeCustomDesc": "3-10 huruf atau angka. Kedua kode berfungsi.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Hapus Teman",
   "lbRemoveMember": "Hapus anggota",
   "lbRemovingBtn": "Menghapus...",
-  "lbRolePrompt": "Pertama, apa yang paling menggambarkan Anda? Ini membantu kami menyesuaikan pengalaman Anda.",
+  "lbRolePrompt": "Pilih yang paling sesuai.",
   "lbSchool": "Sekolah",
   "lbSchoolMaterials": "Materi Sekolah",
   "lbSendCode": "Kirim Kode",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Nama pengguna wajib diisi",
   "uiUsernameSection": "Nama Pengguna",
   "uiUsernameTaken": "Nama pengguna sudah digunakan",
-  "upgrade": "Tingkatkan"
+  "upgrade": "Tingkatkan",
+  "hpSchoolsEyebrow": "Temukan sekolahmu",
+  "hpSchoolsHeading": "{schools} sekolah di {countries} negara sudah punya papan peringkat.",
+  "hpSchoolsBody": "Setiap sekolah sudah siap. Temukan sekolahmu, bergabunglah, dan setiap permainanmu dihitung untuk sekolahmu.",
+  "hpSchoolsCta": "Temukan sekolahmu",
+  "lbSchoolJoinedPlay": "Kamu bergabung dengan {school}! Mainkan Toonleer hari ini untuk mencetak poin bagi sekolahmu.",
+  "lbSchoolJoinedPlayCta": "Main Toonleer hari ini"
 }

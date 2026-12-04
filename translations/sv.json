@@ -345,7 +345,7 @@
   "lbCancel": "Avbryt",
   "lbCannotFollowSelf": "Du kan inte följa dig själv",
   "lbChooseFullBirthdate": "Välj år, månad och dag",
-  "lbChooseRole": "Om dig",
+  "lbChooseRole": "Jag är...",
   "lbChooseType": "Välj Typ",
   "lbCodeCustom": "Egen kod",
   "lbCodeCustomDesc": "3-10 bokstäver eller siffror. Båda koderna fungerar.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Ta Bort Vän",
   "lbRemoveMember": "Ta bort medlem",
   "lbRemovingBtn": "Tar bort...",
-  "lbRolePrompt": "Vad beskriver dig bäst? Det hjälper oss att anpassa din upplevelse.",
+  "lbRolePrompt": "Välj det som passar bäst.",
   "lbSchool": "Skola",
   "lbSchoolMaterials": "Skolmaterial",
   "lbSendCode": "Skicka Kod",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Användarnamn krävs",
   "uiUsernameSection": "Användarnamn",
   "uiUsernameTaken": "Användarnamnet är redan taget",
-  "upgrade": "Uppgradera"
+  "upgrade": "Uppgradera",
+  "hpSchoolsEyebrow": "Hitta din skola",
+  "hpSchoolsHeading": "{schools} skolor i {countries} länder har redan en topplista.",
+  "hpSchoolsBody": "Varje skola är redo. Hitta din, gå med, och varje spel du spelar räknas för din skola.",
+  "hpSchoolsCta": "Hitta din skola",
+  "lbSchoolJoinedPlay": "Du gick med i {school}! Spela dagens Toonleer för att ta poäng åt din skola.",
+  "lbSchoolJoinedPlayCta": "Spela dagens Toonleer"
 }

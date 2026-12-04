@@ -345,7 +345,7 @@
   "lbCancel": "Ghairi",
   "lbCannotFollowSelf": "Huwezi kujifuata mwenyewe",
   "lbChooseFullBirthdate": "Chagua mwaka, mwezi na siku yako",
-  "lbChooseRole": "Kuhusu Wewe",
+  "lbChooseRole": "Mimi ni...",
   "lbChooseType": "Chagua Aina",
   "lbCodeCustom": "Msimbo wako",
   "lbCodeCustomDesc": "Herufi au nambari 3-10. Misimbo yote miwili hufanya kazi.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Ondoa Rafiki",
   "lbRemoveMember": "Ondoa mwanachama",
   "lbRemovingBtn": "Inaondoa...",
-  "lbRolePrompt": "Kwanza, ni nini kinachokuelezea vizuri zaidi? Hii inatusaidia kubinafsisha uzoefu wako.",
+  "lbRolePrompt": "Chagua kinachokufaa zaidi.",
   "lbSchool": "Shule",
   "lbSchoolMaterials": "Nyenzo za Shule",
   "lbSendCode": "Tuma Msimbo",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Jina la mtumiaji linahitajika",
   "uiUsernameSection": "Jina la Mtumiaji",
   "uiUsernameTaken": "Jina la mtumiaji tayari limetumika",
-  "upgrade": "Panda Ngazi"
+  "upgrade": "Panda Ngazi",
+  "hpSchoolsEyebrow": "Tafuta shule yako",
+  "hpSchoolsHeading": "Shule {schools} katika nchi {countries} tayari zina ubao wa viongozi.",
+  "hpSchoolsBody": "Kila shule iko tayari. Tafuta yako, jiunge, na kila mchezo utakaocheza utahesabiwa kwa shule yako.",
+  "hpSchoolsCta": "Tafuta shule yako",
+  "lbSchoolJoinedPlay": "Umejiunga na {school}! Cheza Toonleer ya leo ili kupata pointi kwa shule yako.",
+  "lbSchoolJoinedPlayCta": "Cheza Toonleer ya leo"
 }

@@ -345,7 +345,7 @@
   "lbCancel": "Скасувати",
   "lbCannotFollowSelf": "Не можна стежити за собою",
   "lbChooseFullBirthdate": "Оберіть рік, місяць і день",
-  "lbChooseRole": "Про вас",
+  "lbChooseRole": "Я...",
   "lbChooseType": "Вибрати тип",
   "lbCodeCustom": "Власний код",
   "lbCodeCustomDesc": "3-10 літер або цифр. Працюють обидва коди.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Видалити друга",
   "lbRemoveMember": "Видалити учасника",
   "lbRemovingBtn": "Видалення...",
-  "lbRolePrompt": "Що найкраще вас описує? Це допоможе нам адаптувати ваш досвід.",
+  "lbRolePrompt": "Обери те, що підходить найкраще.",
   "lbSchool": "Школа",
   "lbSchoolMaterials": "Шкільні матеріали",
   "lbSendCode": "Надіслати код",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Ім'я користувача є обов'язковим",
   "uiUsernameSection": "Ім'я користувача",
   "uiUsernameTaken": "Це ім'я користувача вже зайнято",
-  "upgrade": "Оновити"
+  "upgrade": "Оновити",
+  "hpSchoolsEyebrow": "Знайди свою школу",
+  "hpSchoolsHeading": "{schools} шкіл у {countries} країнах уже мають таблицю лідерів.",
+  "hpSchoolsBody": "Кожна школа вже чекає. Знайди свою, приєднайся, і кожна твоя гра рахуватиметься для школи.",
+  "hpSchoolsCta": "Знайти свою школу",
+  "lbSchoolJoinedPlay": "Ти приєднався до {school}! Зіграй сьогоднішній Toonleer, щоб заробити очки для своєї школи.",
+  "lbSchoolJoinedPlayCta": "Зіграти сьогоднішній Toonleer"
 }

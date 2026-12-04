@@ -345,7 +345,7 @@
   "lbCancel": "Cancelar",
   "lbCannotFollowSelf": "Não podes seguir-te a ti próprio",
   "lbChooseFullBirthdate": "Escolhe o ano, mês e dia",
-  "lbChooseRole": "Sobre Você",
+  "lbChooseRole": "Eu sou...",
   "lbChooseType": "Escolher Tipo",
   "lbCodeCustom": "Código personalizado",
   "lbCodeCustomDesc": "3-10 letras ou números. Ambos os códigos funcionam.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Remover Amigo",
   "lbRemoveMember": "Remover membro",
   "lbRemovingBtn": "Removendo...",
-  "lbRolePrompt": "Primeiro, o que melhor descreve você? Isso nos ajuda a personalizar sua experiência.",
+  "lbRolePrompt": "Escolha a opção que mais combina com você.",
   "lbSchool": "Escola",
   "lbSchoolMaterials": "Materiais Escolares",
   "lbSendCode": "Enviar Código",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Nome de usuário é obrigatório",
   "uiUsernameSection": "Nome de usuário",
   "uiUsernameTaken": "Nome de usuário já em uso",
-  "upgrade": "Atualizar"
+  "upgrade": "Atualizar",
+  "hpSchoolsEyebrow": "Encontre sua escola",
+  "hpSchoolsHeading": "{schools} escolas em {countries} países já têm um ranking.",
+  "hpSchoolsBody": "Cada escola está pronta e à espera. Encontre a sua, entre, e cada jogo que você jogar conta para sua escola.",
+  "hpSchoolsCta": "Encontre sua escola",
+  "lbSchoolJoinedPlay": "Você entrou em {school}! Jogue o Toonleer de hoje para pontuar pela sua escola.",
+  "lbSchoolJoinedPlayCta": "Jogar o Toonleer de hoje"
 }

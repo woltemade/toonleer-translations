@@ -345,7 +345,7 @@
   "lbCancel": "বাতিল",
   "lbCannotFollowSelf": "আপনি নিজেকে ফলো করতে পারবেন না",
   "lbChooseFullBirthdate": "আপনার বছর, মাস ও দিন বেছে নিন",
-  "lbChooseRole": "আপনার সম্পর্কে",
+  "lbChooseRole": "আমি একজন...",
   "lbChooseType": "ধরন বেছে নিন",
   "lbCodeCustom": "নিজস্ব কোড",
   "lbCodeCustomDesc": "৩-১০ অক্ষর বা সংখ্যা। দুটো কোডই কাজ করে।",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "বন্ধু সরান",
   "lbRemoveMember": "সদস্য সরান",
   "lbRemovingBtn": "সরানো হচ্ছে...",
-  "lbRolePrompt": "প্রথমে বলুন, আপনাকে সবচেয়ে ভালো কোনটি বর্ণনা করে? এটি আমাদের আপনার অভিজ্ঞতা কাস্টমাইজ করতে সাহায্য করবে।",
+  "lbRolePrompt": "যেটি সবচেয়ে মানানসই, সেটি বেছে নাও।",
   "lbSchool": "স্কুল",
   "lbSchoolMaterials": "স্কুল সামগ্রী",
   "lbSendCode": "কোড পাঠান",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "ব্যবহারকারীর নাম প্রয়োজন",
   "uiUsernameSection": "ব্যবহারকারীর নাম",
   "uiUsernameTaken": "ব্যবহারকারীর নাম ইতিমধ্যে নেওয়া হয়েছে",
-  "upgrade": "আপগ্রেড করুন"
+  "upgrade": "আপগ্রেড করুন",
+  "hpSchoolsEyebrow": "তোমার স্কুল খুঁজে নাও",
+  "hpSchoolsHeading": "{countries}টি দেশের {schools}টি স্কুলের লিডারবোর্ড আগে থেকেই তৈরি।",
+  "hpSchoolsBody": "প্রতিটি স্কুল প্রস্তুত। তোমার স্কুল খুঁজে যোগ দাও, তোমার প্রতিটি খেলা তোমার স্কুলের জন্য গোনা হবে।",
+  "hpSchoolsCta": "তোমার স্কুল খুঁজে নাও",
+  "lbSchoolJoinedPlay": "তুমি {school}-এ যোগ দিয়েছ! স্কুলের জন্য পয়েন্ট পেতে আজকের Toonleer খেলো।",
+  "lbSchoolJoinedPlayCta": "আজকের Toonleer খেলো"
 }

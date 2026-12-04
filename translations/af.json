@@ -345,7 +345,7 @@
   "lbCancel": "Kanselleer",
   "lbCannotFollowSelf": "Jy kan nie jouself volg nie",
   "lbChooseFullBirthdate": "Kies jou jaar, maand en dag",
-  "lbChooseRole": "Oor Jou",
+  "lbChooseRole": "Ek is 'n...",
   "lbChooseType": "Kies Tipe",
   "lbCodeCustom": "Eie kode",
   "lbCodeCustomDesc": "3-10 letters of syfers. Albei kodes werk.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Verwyder Vriend",
   "lbRemoveMember": "Verwyder lid",
   "lbRemovingBtn": "Verwyder...",
-  "lbRolePrompt": "Eers, wat beskryf jou die beste? Dit help ons om jou ervaring aan te pas.",
+  "lbRolePrompt": "Kies die een wat die beste pas.",
   "lbSchool": "Skool",
   "lbSchoolMaterials": "Skoolmateriaal",
   "lbSendCode": "Stuur Kode",
@@ -1238,5 +1238,11 @@
   "uiUsernameRequired": "Gebruikersnaam is vereis",
   "uiUsernameSection": "Gebruikersnaam",
   "uiUsernameTaken": "Gebruikersnaam is al geneem",
-  "upgrade": "Opgradeer"
+  "upgrade": "Opgradeer",
+  "hpSchoolsEyebrow": "Vind jou skool",
+  "hpSchoolsHeading": "{schools} skole in {countries} lande het reeds 'n puntelys.",
+  "hpSchoolsBody": "Elke skool staan gereed. Vind joune, sluit aan, en elke spel wat jy speel tel vir jou skool.",
+  "hpSchoolsCta": "Vind jou skool",
+  "lbSchoolJoinedPlay": "Jy het by {school} aangesluit! Speel vandag se Toonleer om punte vir jou skool te verdien.",
+  "lbSchoolJoinedPlayCta": "Speel vandag se Toonleer"
 }

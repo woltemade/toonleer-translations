@@ -345,7 +345,7 @@
   "lbCancel": "إلغاء",
   "lbCannotFollowSelf": "لا يمكنك متابعة نفسك",
   "lbChooseFullBirthdate": "اختر السنة والشهر واليوم",
-  "lbChooseRole": "عنك أنت",
+  "lbChooseRole": "أنا...",
   "lbChooseType": "اختر النوع",
   "lbCodeCustom": "رمز مخصص",
   "lbCodeCustomDesc": "3-10 حروف أو أرقام. كلا الرمزين يعمل.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "إزالة صديق",
   "lbRemoveMember": "إزالة عضو",
   "lbRemovingBtn": "جارٍ الإزالة...",
-  "lbRolePrompt": "أولاً، ما الذي يصفك أفضل؟ هذا يساعدنا على تخصيص تجربتك.",
+  "lbRolePrompt": "اختر الأنسب لك.",
   "lbSchool": "مدرسة",
   "lbSchoolMaterials": "مواد المدرسة",
   "lbSendCode": "إرسال الرمز",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "اسم المستخدم مطلوب",
   "uiUsernameSection": "اسم المستخدم",
   "uiUsernameTaken": "اسم المستخدم محجوز بالفعل",
-  "upgrade": "ترقية"
+  "upgrade": "ترقية",
+  "hpSchoolsEyebrow": "ابحث عن مدرستك",
+  "hpSchoolsHeading": "{schools} مدرسة في {countries} دولة لديها لوحة صدارة بالفعل.",
+  "hpSchoolsBody": "كل مدرسة جاهزة بانتظارك. ابحث عن مدرستك وانضم إليها، وكل لعبة تلعبها تُحسب لمدرستك.",
+  "hpSchoolsCta": "ابحث عن مدرستك",
+  "lbSchoolJoinedPlay": "انضممت إلى {school}! العب Toonleer اليوم لتحرز نقاطًا لمدرستك.",
+  "lbSchoolJoinedPlayCta": "العب Toonleer اليوم"
 }

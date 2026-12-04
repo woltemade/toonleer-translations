@@ -345,7 +345,7 @@
   "lbCancel": "منسوخ کریں",
   "lbCannotFollowSelf": "آپ خود کو فالو نہیں کر سکتے",
   "lbChooseFullBirthdate": "اپنا سال، مہینہ اور دن چنیں",
-  "lbChooseRole": "آپ کے بارے میں",
+  "lbChooseRole": "میں ہوں...",
   "lbChooseType": "قسم چنیں",
   "lbCodeCustom": "اپنی مرضی کا کوڈ",
   "lbCodeCustomDesc": "3-10 حروف یا اعداد۔ دونوں کوڈ کام کرتے ہیں۔",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "دوست ہٹائیں",
   "lbRemoveMember": "رکن ہٹائیں",
   "lbRemovingBtn": "ہٹایا جا رہا ہے...",
-  "lbRolePrompt": "پہلے بتائیں، آپ کو سب سے بہتر کون سی بات بیان کرتی ہے؟ اس سے ہم آپ کا تجربہ بہتر بنا سکتے ہیں۔",
+  "lbRolePrompt": "جو سب سے موزوں ہو اسے چنیں۔",
   "lbSchool": "اسکول",
   "lbSchoolMaterials": "سکول کا سامان",
   "lbSendCode": "کوڈ بھیجیں",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "صارف نام ضروری ہے",
   "uiUsernameSection": "صارف نام",
   "uiUsernameTaken": "صارف نام پہلے سے لیا گیا ہے",
-  "upgrade": "اپ گریڈ کریں"
+  "upgrade": "اپ گریڈ کریں",
+  "hpSchoolsEyebrow": "اپنا اسکول تلاش کریں",
+  "hpSchoolsHeading": "{countries} ممالک کے {schools} اسکولوں کا لیڈر بورڈ پہلے سے موجود ہے۔",
+  "hpSchoolsBody": "ہر اسکول تیار ہے۔ اپنا اسکول تلاش کریں، اس میں شامل ہوں، اور آپ کا ہر کھیل آپ کے اسکول کے لیے گنا جائے گا۔",
+  "hpSchoolsCta": "اپنا اسکول تلاش کریں",
+  "lbSchoolJoinedPlay": "آپ {school} میں شامل ہو گئے! اپنے اسکول کے لیے پوائنٹس کمانے کو آج کا Toonleer کھیلیں۔",
+  "lbSchoolJoinedPlayCta": "آج کا Toonleer کھیلیں"
 }

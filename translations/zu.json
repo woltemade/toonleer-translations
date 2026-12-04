@@ -345,7 +345,7 @@
   "lbCancel": "Khansela",
   "lbCannotFollowSelf": "Awukwazi ukuzilandela",
   "lbChooseFullBirthdate": "Khetha unyaka, inyanga nosuku lwakho",
-  "lbChooseRole": "Mayelana Nawe",
+  "lbChooseRole": "Ngingu...",
   "lbChooseType": "Khetha Uhlobo",
   "lbCodeCustom": "Ikhodi yakho",
   "lbCodeCustomDesc": "Izinhlamvu noma izinombolo ezi-3-10. Womabili amakhodi ayasebenza.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Susa Umhlobo",
   "lbRemoveMember": "Susa ilungu",
   "lbRemovingBtn": "Iyasusa...",
-  "lbRolePrompt": "Okokuqala, yini ekukuchazayo kangcono? Lokhu kusisiza ukulungisa ulwazi lwakho.",
+  "lbRolePrompt": "Khetha okufanele kakhulu.",
   "lbSchool": "Isikole",
   "lbSchoolMaterials": "Izinto Zeskoli",
   "lbSendCode": "Thumela Ikhodi",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Igama lomsebenzisi liyadingeka",
   "uiUsernameSection": "Igama Lomsebenzisi",
   "uiUsernameTaken": "Igama lomsebenzisi selithathe",
-  "upgrade": "Phakamisa"
+  "upgrade": "Phakamisa",
+  "hpSchoolsEyebrow": "Thola isikole sakho",
+  "hpSchoolsHeading": "Izikole ezingu-{schools} emazweni angu-{countries} sezinebhodi lokuhola.",
+  "hpSchoolsBody": "Sonke isikole silindile. Thola esakho, ujoyine, futhi yonke imidlalo oyidlalayo ibalelwa isikole sakho.",
+  "hpSchoolsCta": "Thola isikole sakho",
+  "lbSchoolJoinedPlay": "Ujoyine i-{school}! Dlala i-Toonleer yanamuhla ukuze uthole amaphuzu esikoleni sakho.",
+  "lbSchoolJoinedPlayCta": "Dlala i-Toonleer yanamuhla"
 }

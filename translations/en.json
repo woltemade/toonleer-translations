@@ -410,7 +410,7 @@
   "lbCancel": "Cancel",
   "lbCannotFollowSelf": "You cannot follow yourself",
   "lbChooseFullBirthdate": "Choose your year, month and day",
-  "lbChooseRole": "About You",
+  "lbChooseRole": "I am a...",
   "lbChooseType": "What kind of leaderboard?",
   "lbCodeCustom": "Custom code",
   "lbCodeCustomDesc": "3-10 letters or numbers. Both codes work.",
@@ -543,7 +543,7 @@
   "lbRemoveFriend": "Remove Friend",
   "lbRemoveMember": "Remove member",
   "lbRemovingBtn": "Removing...",
-  "lbRolePrompt": "First, what best describes you? This helps us tailor your experience.",
+  "lbRolePrompt": "Choose the one that fits best.",
   "lbSavingUsername": "Saving...",
   "lbSchool": "School",
   "lbSchoolMaterials": "School Materials",
@@ -1362,5 +1362,11 @@
   "uiUsernameTaken": "Username already taken",
   "upgrade": "Upgrade",
   "videoNotSupported": "Your browser can't make videos yet - try Chrome, or use Share Image.",
-  "videoRenderError": "Something went wrong rendering the video."
+  "videoRenderError": "Something went wrong rendering the video.",
+  "hpSchoolsEyebrow": "Find your school",
+  "hpSchoolsHeading": "{schools} schools in {countries} countries already have a leaderboard.",
+  "hpSchoolsBody": "Every school is ready and waiting. Find yours, join it, and every game you play counts for your school.",
+  "hpSchoolsCta": "Find your school",
+  "lbSchoolJoinedPlay": "You joined {school}! Play today's Toonleer to score for your school.",
+  "lbSchoolJoinedPlayCta": "Play today's Toonleer"
 }

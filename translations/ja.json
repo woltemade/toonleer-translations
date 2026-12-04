@@ -345,7 +345,7 @@
   "lbCancel": "キャンセル",
   "lbCannotFollowSelf": "自分をフォローすることはできません",
   "lbChooseFullBirthdate": "年・月・日を選んでください",
-  "lbChooseRole": "あなたについて",
+  "lbChooseRole": "わたしは…",
   "lbChooseType": "タイプを選択",
   "lbCodeCustom": "カスタムコード",
   "lbCodeCustomDesc": "3〜10文字の英数字。どちらのコードも使えます。",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "友達を削除",
   "lbRemoveMember": "メンバーを削除",
   "lbRemovingBtn": "削除中...",
-  "lbRolePrompt": "まず、あなたに最も当てはまるものはどれですか？より良い体験をご提供するためにお知らせください。",
+  "lbRolePrompt": "いちばん当てはまるものを選んでください。",
   "lbSchool": "学校",
   "lbSchoolMaterials": "学校教材",
   "lbSendCode": "コードを送信",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "ユーザー名は必須です",
   "uiUsernameSection": "ユーザー名",
   "uiUsernameTaken": "このユーザー名は既に使用されています",
-  "upgrade": "アップグレード"
+  "upgrade": "アップグレード",
+  "hpSchoolsEyebrow": "自分の学校を探そう",
+  "hpSchoolsHeading": "{countries}か国の{schools}校に、すでにランキングがあります。",
+  "hpSchoolsBody": "どの学校も準備完了。自分の学校を見つけて参加すれば、プレイするたびに学校のポイントになります。",
+  "hpSchoolsCta": "学校を探す",
+  "lbSchoolJoinedPlay": "{school}に参加しました！今日のToonleerをプレイして、学校のポイントを稼ごう。",
+  "lbSchoolJoinedPlayCta": "今日のToonleerをプレイ"
 }

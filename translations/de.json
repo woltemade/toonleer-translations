@@ -345,7 +345,7 @@
   "lbCancel": "Abbrechen",
   "lbCannotFollowSelf": "Du kannst dir nicht selbst folgen",
   "lbChooseFullBirthdate": "Wähle Jahr, Monat und Tag",
-  "lbChooseRole": "Über Sie",
+  "lbChooseRole": "Ich bin...",
   "lbChooseType": "Typ Wählen",
   "lbCodeCustom": "Eigener Code",
   "lbCodeCustomDesc": "3-10 Buchstaben oder Zahlen. Beide Codes funktionieren.",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "Freund Entfernen",
   "lbRemoveMember": "Mitglied entfernen",
   "lbRemovingBtn": "Entfernen...",
-  "lbRolePrompt": "Was beschreibt Sie am besten? So können wir Ihr Erlebnis anpassen.",
+  "lbRolePrompt": "Wähle, was am besten passt.",
   "lbSchool": "Schule",
   "lbSchoolMaterials": "Schulmaterialien",
   "lbSendCode": "Code Senden",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "Benutzername ist erforderlich",
   "uiUsernameSection": "Benutzername",
   "uiUsernameTaken": "Benutzername bereits vergeben",
-  "upgrade": "Upgrade"
+  "upgrade": "Upgrade",
+  "hpSchoolsEyebrow": "Finde deine Schule",
+  "hpSchoolsHeading": "{schools} Schulen in {countries} Ländern haben schon eine Bestenliste.",
+  "hpSchoolsBody": "Jede Schule ist bereit. Finde deine, tritt bei, und jedes Spiel zählt für deine Schule.",
+  "hpSchoolsCta": "Finde deine Schule",
+  "lbSchoolJoinedPlay": "Du bist {school} beigetreten! Spiel das heutige Toonleer und sammle Punkte für deine Schule.",
+  "lbSchoolJoinedPlayCta": "Heutiges Toonleer spielen"
 }

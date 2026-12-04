@@ -345,7 +345,7 @@
   "lbCancel": "रद्द करें",
   "lbCannotFollowSelf": "आप स्वयं को फॉलो नहीं कर सकते",
   "lbChooseFullBirthdate": "अपना साल, महीना और दिन चुनें",
-  "lbChooseRole": "आपके बारे में",
+  "lbChooseRole": "मैं हूँ...",
   "lbChooseType": "प्रकार चुनें",
   "lbCodeCustom": "कस्टम कोड",
   "lbCodeCustomDesc": "3-10 अक्षर या अंक। दोनों कोड चलते हैं।",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "मित्र हटाएं",
   "lbRemoveMember": "सदस्य हटाएं",
   "lbRemovingBtn": "हटाया जा रहा है...",
-  "lbRolePrompt": "पहले बताएं, आपको सबसे अच्छा क्या बताता है? इससे हम आपका अनुभव बेहतर बना सकते हैं।",
+  "lbRolePrompt": "जो सबसे अच्छा लगे, उसे चुनें।",
   "lbSchool": "स्कूल",
   "lbSchoolMaterials": "स्कूल सामग्री",
   "lbSendCode": "कोड भेजें",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "उपयोगकर्ता नाम आवश्यक है",
   "uiUsernameSection": "उपयोगकर्ता नाम",
   "uiUsernameTaken": "उपयोगकर्ता नाम पहले से लिया हुआ है",
-  "upgrade": "अपग्रेड करें"
+  "upgrade": "अपग्रेड करें",
+  "hpSchoolsEyebrow": "अपना स्कूल खोजें",
+  "hpSchoolsHeading": "{countries} देशों के {schools} स्कूलों का लीडरबोर्ड पहले से तैयार है।",
+  "hpSchoolsBody": "हर स्कूल तैयार है। अपना स्कूल खोजें, उसमें शामिल हों, और आपका हर खेल आपके स्कूल के लिए गिना जाएगा।",
+  "hpSchoolsCta": "अपना स्कूल खोजें",
+  "lbSchoolJoinedPlay": "आप {school} में शामिल हो गए! अपने स्कूल के लिए अंक पाने को आज का Toonleer खेलें।",
+  "lbSchoolJoinedPlayCta": "आज का Toonleer खेलें"
 }

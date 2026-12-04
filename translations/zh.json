@@ -345,7 +345,7 @@
   "lbCancel": "取消",
   "lbCannotFollowSelf": "不能关注自己",
   "lbChooseFullBirthdate": "选择年、月、日",
-  "lbChooseRole": "关于您",
+  "lbChooseRole": "我是……",
   "lbChooseType": "选择类型",
   "lbCodeCustom": "自定义码",
   "lbCodeCustomDesc": "3-10 个字母或数字。两种代码都有效。",
@@ -472,7 +472,7 @@
   "lbRemoveFriend": "删除好友",
   "lbRemoveMember": "移除成员",
   "lbRemovingBtn": "移除中...",
-  "lbRolePrompt": "首先，哪项最能描述您？这有助于我们为您定制体验。",
+  "lbRolePrompt": "选择最符合你的一项。",
   "lbSchool": "学校",
   "lbSchoolMaterials": "学校材料",
   "lbSendCode": "发送代码",
@@ -1237,5 +1237,11 @@
   "uiUsernameRequired": "用户名是必填项",
   "uiUsernameSection": "用户名",
   "uiUsernameTaken": "用户名已被使用",
-  "upgrade": "升级"
+  "upgrade": "升级",
+  "hpSchoolsEyebrow": "找到你的学校",
+  "hpSchoolsHeading": "{countries} 个国家的 {schools} 所学校已经有了排行榜。",
+  "hpSchoolsBody": "每所学校都已准备就绪。找到你的学校，加入它，你玩的每一局都会为学校加分。",
+  "hpSchoolsCta": "找到你的学校",
+  "lbSchoolJoinedPlay": "你已加入 {school}！玩今天的 Toonleer，为你的学校得分。",
+  "lbSchoolJoinedPlayCta": "玩今天的 Toonleer"
 }
