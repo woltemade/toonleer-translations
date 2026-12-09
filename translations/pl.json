@@ -624,6 +624,7 @@
   "onbAffiliateInvalid": "Nie rozpoznano kodu polecającego - kontynuujemy.",
   "onbAffiliatePlaceholder": "KLUB-MATMA",
   "onbAffiliatePrompt": "Kod polecający (opcjonalnie)",
+  "onbAgeHint": "",
   "onbAvatarHint": "Możesz go zmienić w każdej chwili w swoim profilu.",
   "onbAvatarTitle": "Wybierz awatar",
   "onbBack": "Wstecz",

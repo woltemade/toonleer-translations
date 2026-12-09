@@ -624,6 +624,7 @@
   "onbAffiliateInvalid": "Henvisningskoden blev ikke genkendt - vi fortsætter.",
   "onbAffiliatePlaceholder": "MATEMATIKKLUB",
   "onbAffiliatePrompt": "Henvisningskode (valgfri)",
+  "onbAgeHint": "",
   "onbAvatarHint": "Du kan altid ændre den på din profil.",
   "onbAvatarTitle": "Vælg din avatar",
   "onbBack": "Tilbage",
