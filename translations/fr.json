@@ -40,6 +40,8 @@
   "addChoiceRoleDesc": "Ton rôle décide quels classements tu peux ajouter.",
   "addChoiceSchool": "Mon école",
   "addChoiceSchoolDesc": "Trouve ton école dans la liste. Pas besoin de code.",
+  "addChoiceSocial": "",
+  "addChoiceSocialDesc": "",
   "addDone": "Terminé",
   "addHaveCode": "Tu as un code ? Saisis-le plutôt",
   "addJoinedTitle": "C'est fait !",

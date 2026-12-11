@@ -40,6 +40,8 @@
   "addChoiceRoleDesc": "役割によって、追加できるリーダーボードが決まります。",
   "addChoiceSchool": "自分の学校",
   "addChoiceSchoolDesc": "リストから学校をさがします。コードは不要です。",
+  "addChoiceSocial": "",
+  "addChoiceSocialDesc": "",
   "addDone": "完了",
   "addHaveCode": "コードがある場合はこちら",
   "addJoinedTitle": "参加しました",

@@ -40,6 +40,8 @@
   "addChoiceRoleDesc": "Tu rol decide qué clasificaciones puedes añadir.",
   "addChoiceSchool": "Mi escuela",
   "addChoiceSchoolDesc": "Busca tu escuela en la lista. No hace falta código.",
+  "addChoiceSocial": "",
+  "addChoiceSocialDesc": "",
   "addDone": "Listo",
   "addHaveCode": "¿Tienes un código? Introdúcelo",
   "addJoinedTitle": "Te has unido",
